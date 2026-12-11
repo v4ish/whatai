@@ -1,7 +1,8 @@
 # Whatai
+
 ***
 
-# 🔓 Uncensored LLMs by Size
+# 🔓 Uncensored LLMs Guide
 ### *The Universal Offline & Open-Source Guide*
 
 A comprehensive directory of **100% offline, open-source / open-weights** Large Language Models (LLMs) and local runtimes. Once downloaded, every model runs completely locally on your own hardware with zero telemetry or cloud dependencies.
