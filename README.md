@@ -190,14 +190,14 @@ Whether you are running on a **budget CPU-only laptop**, a **mid-range gaming GP
 ### Recommended Software (100% Local)
 
 #### 1. Core Engines
-*   **`llama-server` / `llama.cpp`:** Lightweight engine supporting CUDA, ROCm, Metal, Vulkan.
+*   **`llama-server` / [llama.cpp](https://github.com/ggml-org/llama.cpp) :** Lightweight engine supporting CUDA, ROCm, Metal, Vulkan.
     ```bash
     # Run locally via llama-server
     ./llama-server -m ./models/Qwen2.5-14B-Instruct-abliterated.Q4_K_M.gguf \
                    -ngl 99 -c 16384 --port 8080
     ```
 
-*   **`Ollama`:** Easy CLI & OpenAI-compatible API server (Windows, macOS, Linux).
+*   **[Ollama](https://github.com/ollama/ollama):** Easy CLI & OpenAI-compatible API server (Windows, macOS, Linux).
     ```bash
     # Daily Driver
     ollama run hermes3:8b
@@ -209,10 +209,10 @@ Whether you are running on a **budget CPU-only laptop**, a **mid-range gaming GP
     ollama run huihui_ai/deepseek-r1-abliterate:14b
     ```
 
-*   **`LM Studio`:** Visual interface with Hugging Face search, GPU layer sliders, and Offline Mode toggle.
+*   **[LM Studio](https://lmstudio.ai/download):** Visual interface with Hugging Face search, GPU layer sliders, and Offline Mode toggle.
 
 #### 2. Roleplay & Custom Tuning
-*   **`KoboldCpp` + `SillyTavern`:** Open-source backend (NVIDIA/AMD/CPU/Metal) paired with the SillyTavern frontend for character cards.
+*   **[KoboldCpp](https://koboldcpp.net/) + [SillyTavern](https://github.com/SillyTavern/SillyTavern):** Open-source backend (NVIDIA/AMD/CPU/Metal) paired with the SillyTavern frontend for character cards.
 
 ### Recommended Sampler Settings
 
