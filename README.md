@@ -1,5 +1,4 @@
-Here is the revised README.md, optimized for UI/UX friendliness. The layout uses clear visual hierarchy, consistent formatting, concise headers, and structured data tables to improve readability and scannability.
-
+# Whatai
 ***
 
 # 🔓 Uncensored LLMs by Size
