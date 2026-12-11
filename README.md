@@ -13,6 +13,8 @@ Whether you are running on a **budget CPU-only laptop**, a **mid-range gaming GP
 >
 > **🌐 Offline & Open-Source Note:** *"Open-source"* in this context refers to models with open weights and permissive licenses, paired with open-source inference engines (`llama.cpp`, KoboldCpp, SillyTavern) so your data stays strictly offline.
 
+Log in to [HuggingFace.co](https://huggingface.co) if you're facing issue downloading
+
 ---
 
 ## 📊 Hardware & Speed Reference
